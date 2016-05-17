@@ -14,4 +14,8 @@
 keytool -exportcert -alias androiddebugkey -keystore path-to-debug-or-production-keystore -list -v
 ```
 
+Observação: A chave SHA1 deve ser gerada com o java keystore usado para assinar a app no modo debug ou release.
+
+
+
 Mais detalhes em: [https://developers.google.com/console/help/new/#installedapplications](https://developers.google.com/console/help/new/#installedapplications)
