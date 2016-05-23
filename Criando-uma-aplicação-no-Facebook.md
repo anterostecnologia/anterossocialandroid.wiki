@@ -1,7 +1,11 @@
 1. Abra [https://developers.facebook.com/](https://developers.facebook.com/)
 2. Conecte-se com seu login no facebook.
-3. No menu **Meus Aplicativos** clique em ***Adicionar um novo aplicativo***.
-![Create new app](http://i.imgur.com/VTpmspj.png)
+3. No menu **Meus Aplicativos** clique em ***Adicionar um novo aplicativo*** e selecione a plataforma Android na tela a seguir:
+![Create new app](http://i.imgur.com/qguFDRW.png)
+4. Informe o nome para sua aplicação:
+![Alt text](http://i.imgur.com/L9O3q7p.png)
+5.
+![Alt text](http://i.imgur.com/L9O3q7p.png)
 4. Open **Dashboard**, where you can find **App ID**
 ![Dashboard](http://i.imgur.com/gyLjQc4.png)
 5. Add **App ID** in your AndroidManifest.xml 
@@ -49,10 +53,11 @@ More detailed: [https://developers.facebook.com/docs/android/getting-started/](h
 
 
 
-http://i.imgur.com/qguFDRW.png
-http://i.imgur.com/L9O3q7p.png
+
+
 http://i.imgur.com/LKsPkGO.png
 http://i.imgur.com/Ha8RCIX.png
 http://i.imgur.com/9HYr0qk.png
 http://i.imgur.com/I48IOrG.png
 http://i.imgur.com/myout03.png
+http://i.imgur.com/JjWwEy3.png
