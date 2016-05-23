@@ -50,3 +50,9 @@ More detailed: [https://developers.facebook.com/docs/android/getting-started/](h
 
 
 http://i.imgur.com/qguFDRW.png
+http://i.imgur.com/L9O3q7p.png
+http://i.imgur.com/LKsPkGO.png
+http://i.imgur.com/Ha8RCIX.png
+http://i.imgur.com/9HYr0qk.png
+http://i.imgur.com/I48IOrG.png
+http://i.imgur.com/myout03.png
