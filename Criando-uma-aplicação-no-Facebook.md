@@ -1,6 +1,6 @@
-1. Open [https://developers.facebook.com/](https://developers.facebook.com/)
-2. Register as developer
-3. Add new app
+1. Abra [https://developers.facebook.com/](https://developers.facebook.com/)
+2. Conecte-se com seu login no facebook.
+3. No menu **Meus Aplicativos** clique em ***Adicionar um novo aplicativo***.
 ![Create new app](http://i.imgur.com/VTpmspj.png)
 4. Open **Dashboard**, where you can find **App ID**
 ![Dashboard](http://i.imgur.com/gyLjQc4.png)
@@ -46,3 +46,7 @@
 11. Open **Status & Review** and start app
 ![Start](http://imgur.com/iJtE5dm.png)
 More detailed: [https://developers.facebook.com/docs/android/getting-started/](https://developers.facebook.com/docs/android/getting-started/)
+
+
+
+http://i.imgur.com/qguFDRW.png
