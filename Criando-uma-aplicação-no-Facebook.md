@@ -15,9 +15,13 @@
 7. Informe o nome do pacote e da activity principal configurados no ```Android Manifest``` da sua app:
 ![Alt text](http://i.imgur.com/I48IOrG.png)
 
-8. 
-![Alt text](http://i.imgur.com/myout03.png)
-9. 
+8. Caso seu app ainda não esteja registrado no Google Play você pode receber a mensagem a seguir, 
+basta clicar em ***Use this package name***:
+
+   ![Alt text](http://i.imgur.com/myout03.png)
+
+9. E por fim para que seu aplicativo possa ser acessado pelos usuários você precisa torná-lo público. Para isto selecione o seu aplicativo no menu ***Meus Aplicativos*** e depois clique em ***Revisão do aplicativo*** no menu do lado esquerdo. Na tela a seguir torne o seu aplicativo público confirmando com SIM na primeira pergunta.
+
 ![Alt text](http://i.imgur.com/JjWwEy3.png)
 
 4. Open **Dashboard**, where you can find **App ID**
